@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /index%20%281%29
+Sitemap: https://www.socialzoomarketing.com/sitemap.xml
